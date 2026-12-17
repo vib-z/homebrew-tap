@@ -1,25 +1,25 @@
 class Faceplate < Formula
   desc "faceplate: live terminal dashboards that you and your agents both read. TOML boards over MCP tools, commands and files, with JSON output"
   homepage "https://github.com/vib-z/faceplate"
-  version "0.1.3"
+  version "0.1.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vib-z/faceplate/releases/download/v0.1.3/faceplate-aarch64-apple-darwin.tar.xz"
-      sha256 "543893dcd933d64f756e5001e007c178ea35918de709fa09e3ef768706e0b501"
+      url "https://github.com/vib-z/faceplate/releases/download/v0.1.4/faceplate-aarch64-apple-darwin.tar.xz"
+      sha256 "e480f81234e691d02b1ff9eacbfa68a69437d2df454ed3ceb5b6fd44e373a1f9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vib-z/faceplate/releases/download/v0.1.3/faceplate-x86_64-apple-darwin.tar.xz"
-      sha256 "2698cabc943ff46e4e6fbd76393e696090ee8a45daab6d50a2d0c236ac5756ed"
+      url "https://github.com/vib-z/faceplate/releases/download/v0.1.4/faceplate-x86_64-apple-darwin.tar.xz"
+      sha256 "38ddb162440855199cf498aa8c55adfe6a754c8c1762a8754cd05b75988f550e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/vib-z/faceplate/releases/download/v0.1.3/faceplate-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "c1695a2850430dedbdba3f51f8df4b3fec82733ff54f38f81bac07dbeace3ba1"
+      url "https://github.com/vib-z/faceplate/releases/download/v0.1.4/faceplate-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ab59432834236b88665fec1cd0c97a2bd68d7716f08b61b1c01dd2cde7a6e54c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vib-z/faceplate/releases/download/v0.1.3/faceplate-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c47d24cad684b62ec9e6f535600b41a275558d9be26dc3f99d627e3de91d9c7a"
+      url "https://github.com/vib-z/faceplate/releases/download/v0.1.4/faceplate-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ccd9304feb33185a7f3ce2c50521406dc7512787642607edd873be68ff1e43e1"
     end
   end
   license "MIT"
